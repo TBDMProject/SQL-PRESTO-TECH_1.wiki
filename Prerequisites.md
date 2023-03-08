@@ -2,7 +2,7 @@ The page shows all the prerequisites that are necessary before starting the actu
 
 <br />  
 
-Table of Contents:
+**Table of Contents:**
 1. [Ubuntu](#ubuntu)
 1. [Java](#java)
 1. [Docker](#docker)
