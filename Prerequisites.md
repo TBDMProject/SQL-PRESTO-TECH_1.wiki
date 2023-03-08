@@ -1,3 +1,7 @@
+The page shows all the prerequisites that are necessary before starting the actual installation.
+
+<br />  
+
 ### Table of Contents:
 1. [Ubuntu](#ubuntu)
 1. [Java](#java)
